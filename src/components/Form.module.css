@@ -1,0 +1,16 @@
+.phoneRow {
+  display: flex;
+  gap: 12px;
+}
+
+.countryCode {
+  flex: 0 0 150px;
+}
+
+.phoneNumber {
+  flex: 1;
+}
+
+.countryCodeLabel {
+  font-size: 12px;
+}

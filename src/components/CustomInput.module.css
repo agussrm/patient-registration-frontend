@@ -1,0 +1,55 @@
+.wrapper {
+  margin-bottom: 14px;
+}
+
+.fieldset {
+  border: 2px solid var(--blue);
+  border-radius: 10px;
+  padding: 2px 12px 10px;
+  margin: 0;
+  transition: border-color 0.15s ease;
+}
+.fieldset:focus-within {
+ box-shadow: rgba(28, 115, 203, 0.12) 4px 4px 4px 1px;
+
+}
+
+.fieldsetError {
+  border-color: #dc2626;
+}
+
+.legend {
+  margin-left: 8px;
+  padding: 0 6px;
+  font-size: 13px;
+  color: var(--blue);
+}
+
+.input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font: inherit;
+  background: transparent;
+  color: var(--text-h);
+}
+
+
+.error {
+  display: block;
+  margin: 4px 0 0 8px;
+  color: #dc2626;
+  font-size: 12px;
+  animation: errorIn 0.2s ease-out;
+}
+
+@keyframes errorIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

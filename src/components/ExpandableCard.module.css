@@ -1,0 +1,26 @@
+.icon {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icon.expanded {
+  transform: rotate(180deg);
+}
+
+.cardWrapper {
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  padding: 14px 20px;
+  background-color: #fff;
+  box-shadow: rgba(28, 115, 203, 0.12) 0px 4px 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}

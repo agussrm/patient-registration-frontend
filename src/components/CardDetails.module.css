@@ -1,0 +1,28 @@
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 14px 0 0;
+  border-top: 1px solid #eef1f5;
+}
+
+.row {
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.label {
+  color: var(--blue);;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-right: 30px;
+}
+
+.value {
+  font-size: 13px;
+  color: #333b4a;
+  font-weight: 500;
+}

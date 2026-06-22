@@ -1,0 +1,22 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.thumbnail {
+  width: 86px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+  background-color: #eef1f5;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e2533;
+}

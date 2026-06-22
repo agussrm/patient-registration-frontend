@@ -1,0 +1,31 @@
+.page {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    margin: 24px 0;
+}
+
+@media (max-width: 480px) {
+    .wrapper {
+        width: 80%;
+        margin: 24px auto;
+    }
+}
+
+.addButtonWrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.emptyState {
+    margin: 48px 0;
+    text-align: center;
+    color: var(--text);
+}
